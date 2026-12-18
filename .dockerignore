@@ -1,0 +1,21 @@
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# Virtualenvs
+venv/
+.venv/
+
+# Env
+.env
+.env.*
